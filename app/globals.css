@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  background: #FFFFFF;
+}
+
+body {
+  background: #FFFFFF;
+  color: #111110;
+  font-family: var(--font-manrope), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #111110;
+  color: #FFFFFF;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #F5F4F1; }
+::-webkit-scrollbar-thumb { background: #111110; border-radius: 2px; }
+
+@layer utilities {
+  .container-pad {
+    @apply px-4 sm:px-6 lg:px-8;
+  }
+  .section-py {
+    @apply py-20 md:py-28 lg:py-36;
+  }
+}
